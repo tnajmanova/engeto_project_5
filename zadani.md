@@ -1,6 +1,4 @@
-# Zadání Engeto Academy
-
-## Projekt : PBI Projekt
+## Zadání PowerBI Projekt
 
 Tento projekt je zaměřen na vizualizování datasetu. Použít můžeš svůj vlastní předpřipravený dataset.
 Zamysli se, která data jsou pro čtenáře nejzajímavější a ta mu nabídni, včetně vhodné interaktivity.
